@@ -14,13 +14,7 @@
 
 name: Continuous Deployment - App
 
-on:
-  push:
-    branches: [ master ]
-  create:
-    tags:
-      - 'v*.*.*'
-
+on: workflow_dispatch
 jobs:
   deploy:
     name: Development Release
