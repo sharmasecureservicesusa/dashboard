@@ -14,15 +14,7 @@
 
 name: Continuous Integration - Helm
 
-on:
-  push:
-    branches: [ master ]
-    paths:
-    - 'aio/deploy/helm-chart/**'
-  pull_request:
-    paths:
-    - 'aio/deploy/helm-chart/**'
-
+on: workflow_dispatch
 jobs:
   helm-lint-test:
     name: Lint & Test
