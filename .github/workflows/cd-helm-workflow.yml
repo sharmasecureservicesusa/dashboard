@@ -14,14 +14,7 @@
 
 name: Continuous Deployment - Helm
 
-on:
-  push:
-    branches: [ master ]
-    paths:
-    - 'aio/deploy/helm-chart/**'
-    - 'aio/scripts/helm-release-chart.sh'
-    - '.github/workflows/cd-helm-workflow.yml'
-
+on: workflow_dispatch
 jobs:
   release:
     name: Helm Chart Release
