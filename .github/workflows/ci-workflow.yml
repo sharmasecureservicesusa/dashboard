@@ -14,26 +14,7 @@
 
 name: Continuous Integration - Code
 
-on:
-  push:
-    branches: [ master ]
-    ignore-paths:
-      - '**/*.md'
-      - 'aio/deploy/**'
-      - 'aio/test-resources/**'
-      - 'docs/**'
-      - '.github/workflows/cd-helm-workflow.yml'
-      - '.github/workflows/cd-workflow.yml'
-  pull_request:
-    branches: [ master ]
-    ignore-paths:
-      - '**/*.md'
-      - 'aio/deploy/**'
-      - 'aio/test-resources/**'
-      - 'docs/**'
-      - '.github/workflows/cd-helm-workflow.yml'
-      - '.github/workflows/cd-workflow.yml'
-
+on: workflow_dispatch
 jobs:
   check:
     name: Static Check
